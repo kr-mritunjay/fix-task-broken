@@ -1,0 +1,23 @@
+Skipping image OS validation for hb__e7eaa49e2cb42a4c51782aa1a203d411: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "C:\Users\MRITUNJAY KUMAR\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+    ...<3 lines>...
+    )
+  File "C:\Users\MRITUNJAY KUMAR\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 981, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "C:\Users\MRITUNJAY KUMAR\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 966, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "C:\Users\MRITUNJAY KUMAR\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker_unix.py", line 186, in download_file
+    await self._env._run_docker_compose_command(
+    ...<2 lines>...
+    )
+  File "C:\Users\MRITUNJAY KUMAR\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 625, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__vyf3ntv__env --project-directory D:\Handshake\fix-task-broken.tar\fix-task-broken\log-report\environment -f C:\Users\MRITUNJAY KUMAR\AppData\Local\Temp\tmph273c9e_\log-report__Vyf3NTV__env-docker-compose-resources.json -f C:\Users\MRITUNJAY KUMAR\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\MRITUNJAY KUMAR\AppData\Local\Temp\tmpf7da_zdk\docker-compose-mounts.json -f C:\Users\MRITUNJAY KUMAR\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-egress-control.yaml -f C:\Users\MRITUNJAY KUMAR\AppData\Local\Temp\tmpe64rryuy\docker-compose-egress-control-services.json cp main:/app/report.json jobs\2026-07-02__19-58-06\log-report__Vyf3NTV\artifacts\app\report.json. Return code: 1. Stdout:  log-report__vyf3ntv__env-main-1 copy log-report__vyf3ntv__env-main-1:/app/report.json to jobs\2026-07-02__19-58-06\log-report__Vyf3NTV\artifacts\app\report.json Copying
+Error response from daemon: Could not find the file /app/report.json in container d9919d588842abf4c264a7365ce2f4b1374a90078b5f5e0ae42c712e8ffca5f2
+. Stderr: None. 

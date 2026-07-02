@@ -1,0 +1,2 @@
+wrote /app/report.json
+/solution/solve.sh: line 5: total_requests:: command not found
